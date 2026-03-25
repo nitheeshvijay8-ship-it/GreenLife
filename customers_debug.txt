@@ -1,0 +1,6 @@
+﻿Id	Name	Email	Username	Password
+100	John Smith	john@example.com	john@example.com	pass123
+101	Jane Doe	jane@example.com	jane@example.com	pass456
+102	nitheeh	nitheesh@gmail.com	nitheesh@gmail.com	1234
+103	nitheesh	Nitheesh15@gmail.com	Nitheesh15@gmail.com	123456
+104	nitheesh	nithyyy@gmail.com	nithyyy@gmail.com	1234
